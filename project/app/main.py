@@ -19,4 +19,4 @@ async def upload_image(file: UploadFile = File(...)):
         url = upload_file_to_s3(file.file, unique_name)
         return {"message": "Upload successful", "url": url}
     except Exception as e:
-        raise HTTPException(500, f"S3 Upload failed: {str(e)}")
+        raise HTTPException(500, f"S3 Upload has failed: {str(e)}")
